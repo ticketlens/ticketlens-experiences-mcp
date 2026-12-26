@@ -1,5 +1,7 @@
 # TicketLens Experiences MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ticketlens-ticketlens-experiences-mcp-0f058774/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ticketlens-ticketlens-experiences-mcp-0f058774)
+
 Official remote MCP server and REST API for discovering tours, tickets, attractions, and activities with TicketLens.
 
 TicketLens provides a public hosted remote MCP server at `https://mcp.ticketlens.com/` and a versioned REST API at `https://api.ticketlens.com/v1` for AI travel planners, destination discovery flows, and custom integrations. The same hosted inventory covers guided tours, attraction tickets, hop-on hop-off buses, sports tickets, and other event tickets.
